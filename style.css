@@ -4,12 +4,12 @@
     --text-primary: #1B1A17;
     --transition: all 0.3s ease;
     /* Typography (edit these to change the site's global font) */
-    --font-family: "EB Garamond", Garamond, "Times New Roman", serif;
+    --font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     --text-size: 1.3rem;
     --text-size-name: calc(var(--text-size) * 1.5);
     --line-height: 1.7;
-    --font-weight-body: 400;
-    --font-weight-heading: 500;
+    --font-weight-body: 300;
+    --font-weight-heading: 400;
     --letter-spacing: 0;
     --paragraph-gap: 1.5rem;
     --hero-name-gap: 2rem;
